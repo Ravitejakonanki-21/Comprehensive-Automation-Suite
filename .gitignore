@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.eggs/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+logs/
+
+# Data outputs
+data/scraped/
+data/reports/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# Task state (runtime JSON, can be regenerated)
+configs/tasks.json
+
+# IDE
+.vscode/
+.idea/
