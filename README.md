@@ -286,8 +286,14 @@ pytest tests/test_web_scraper.py -v
 ---
 
 ## Screenshots
+<img width="1266" height="797" alt="Screenshot 2026-04-02 at 7 41 20 AM" src="https://github.com/user-attachments/assets/1fabcdf6-576b-4f2c-a2f2-e132504afd4a" />
+<img width="1256" height="796" alt="Screenshot 2026-04-02 at 7 41 09 AM" src="https://github.com/user-attachments/assets/12f6f548-195f-4d4b-9b28-a6805ebbc90d" />
+<img width="1271" height="789" alt="Screenshot 2026-04-02 at 7 41 00 AM" src="https://github.com/user-attachments/assets/0251e18a-a9d9-4104-a3cf-5a6ff97a41c5" />
+<img width="1256" height="794" alt="Screenshot 2026-04-02 at 7 40 50 AM" src="https://github.com/user-attachments/assets/9f3e8b56-4549-4acd-8cae-b055c0018e79" />
+<img width="1261" height="795" alt="Screenshot 2026-04-02 at 7 41 30 AM" src="https://github.com/user-attachments/assets/34336a0b-c122-43ef-8deb-9a74b36f73d2" />
+<img width="1273" height="791" alt="Screenshot 2026-04-02 at 7 41 39 AM" src="https://github.com/user-attachments/assets/62d8f329-7b8f-459b-b106-8fafa2b7ff5f" />
+<img width="1226" height="782" alt="Screenshot 2026-04-02 at 7 42 12 AM" src="https://github.com/user-attachments/assets/e7ec8fd4-b252-4520-aba2-02a6e9d76345" />
 
-> _Launch the GUI and take screenshots with your system's screenshot tool to populate this section._
 
 | Tab | Description |
 |---|---|
